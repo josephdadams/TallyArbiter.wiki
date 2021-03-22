@@ -7,3 +7,5 @@ Tally Arbiter can send source, device, and tally data from a local instance with
 * Tally Arbiter will handle this incoming tally data as it would any local source.
 * You can also flash/ping listener clients the same way you would if they were local.
 * **If a Tally Arbiter Cloud Client is removed, all Sources and Devices associated with that Cloud Client will be removed.**
+
+Video Tutorial: https://youtu.be/yvWg1NuH248
