@@ -38,6 +38,9 @@ Use TTGO_T Display devices with Tally Arbiter using [peterfdej](http://github.co
 ## VMix Tally Emulation
 Tally Arbiter will also emulate a VMix server, which means you can use any compatible VMix tally client to view tally as well, such as the [VMix M5Stick Tally Light](https://github.com/guido-visser/vMix-M5Stick-Tally-Light) project by Guido Visser. Follow the instructions on that repository to set up your M5Stick device, and specify Tally Arbiter as your VMix server!
 
+## Roland Smart Tally Emulation
+Tally Arbiter will emulate a Roland Smart Tally server, which means you can use any compatible Roland Smart Tally client to view tally, provided that the client supports a custom port number. By default, Roland Smart Tally uses port `80` which is a privileged port and we don't want to force users to run Tally Arbiter with those privileges by default. For a great Smart Tally client, check out [Smart Tally Atom Client](https://github.com/Xylopyrographer/STAC) by [Xylopyrographer](https://github.com/Xylopyrographer).
+
 ## Creating your own listener client
 Tally Arbiter can send data over the socket.io protocol to your listener. You can make use of the following event emitters:
 * `bus_options`: Send no arguments; Returns a `bus_options` event with an array of available busses (preview and program).
